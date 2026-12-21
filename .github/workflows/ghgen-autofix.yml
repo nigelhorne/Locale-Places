@@ -14,9 +14,9 @@ jobs:
   optimize:
     runs-on: ubuntu-latest
     steps:
-      - uses: nigelhorne/App-GHGen@v13
+      - uses: nigelhorne/App-GHGen@v14
       - uses: actions/checkout@v7
-      - uses: nigelhorne/App-GHGen@v13
+      - uses: nigelhorne/App-GHGen@v14
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           auto-fix: true
