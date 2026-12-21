@@ -22,7 +22,7 @@ use Scalar::Util;
 
 =head1 NAME
 
-Locale::Places - Translate places between different languages using http://download.geonames.org/
+Locale::Places - Translate placenames between different languages using http://download.geonames.org/
 
 =head1 VERSION
 

@@ -1,6 +1,6 @@
 ## Name
 
-Locale::Places - Translate places between different languages using http://download.geonames.org/
+Locale::Places - Translate placenames between different languages using http://download.geonames.org/
 
 ## Version
 
